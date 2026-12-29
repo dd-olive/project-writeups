@@ -16,7 +16,7 @@ In practice, I learned how to work with AI prompting for rapid prototyping and i
 
 I concluded the 2nd draft with a clearer set of use cases and milestones should I develop a third draft and continue the project.
 
-[GitHub Repository]([https://github.com/dd-olive/STOA2-2nd-draft.git](https://github.com/digitaldebrief/STOA2-2nd-draft)) (access controlled by digitaldebrief)
+[GitHub Repository](https://github.com/digitaldebrief/STOA2-2nd-draft)) (access controlled by digitaldebrief)
 
 # Other docs
 
